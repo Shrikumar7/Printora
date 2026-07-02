@@ -1,0 +1,1746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Printora | Premium Bespoke Custom Photo Framing Studio</title>
+  <meta name="description" content="Transform your memories into timeless wall art. Customize genuine timber frames, acid-free mats, museum glass, and visualize in high-resolution rooms. Handcrafted to order.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+<body class="paper-texture light-theme">
+
+  <!-- Sticky Header Navigation -->
+  <header class="sticky-nav">
+    <div class="container nav-container">
+      <a href="#" class="logo" id="nav-logo">
+        Printora <span>Handcrafted</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#" class="active" id="nav-home">Home</a></li>
+          <li><a href="#" id="nav-shop">Shop</a></li>
+          <li><a href="#" id="nav-studio">Custom Frames</a></li>
+          <li><a href="#" id="nav-signature">Artist Collection</a></li>
+          <li><a href="#about" id="nav-about">About</a></li>
+          <li><a href="#faqs" id="nav-faqs">FAQs</a></li>
+          <li><a href="#contact" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <!-- Search bar input toggle -->
+        <div class="search-container">
+          <button class="icon-btn" id="search-btn" aria-label="Search site">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+          <div class="search-dropdown" id="search-dropdown">
+            <input type="text" placeholder="Search products, frame styles..." id="search-input">
+          </div>
+        </div>
+
+        <!-- Wishlist toggle -->
+        <button class="icon-btn relative-btn" id="wishlist-btn" aria-label="View Saved Designs">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge-count" id="wishlist-count">0</span>
+        </button>
+
+        <!-- Cart toggle -->
+        <button class="cart-toggle" id="cart-btn" aria-label="View Shopping Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          Cart
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+
+        <!-- Account / Order Tracking link -->
+        <button class="icon-btn" id="account-btn" aria-label="Account and tracking">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+
+        <!-- Theme Toggle Light/Dark -->
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle light/dark theme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="sun-icon"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+
+        <!-- Admin Shortcut -->
+        <button class="admin-badge-btn" id="admin-shortcut-btn" title="Admin Dashboard">Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SPA VIEWS WRAPPER -->
+  <div class="views-wrapper">
+
+    <!-- ==================== VIEW 1: HOME PAGE ==================== -->
+    <div id="home-view" class="view-section active">
+      
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1>Turn Your Memories<br>Into Timeless Art</h1>
+            <p class="hero-subheading">Upload your favourite moments and customize beautiful premium-quality frames that perfectly match your home.</p>
+            <div class="hero-cta-group">
+              <button class="btn btn-primary" id="hero-create-btn">Create Your Frame</button>
+              <button class="btn btn-secondary" id="hero-explore-btn">Explore Collection</button>
+            </div>
+            <!-- Bulk order alert link -->
+            <div class="bulk-order-hint">
+              <span>Planning a gallery wall or event?</span>
+              <a href="#" id="bulk-order-trigger">Request Bulk Order Pricing</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-image-wrapper">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' viewBox='0 0 800 500'><rect width='100%' height='100%' fill='%23F8F5F1'/><rect x='200' y='100' width='400' height='300' fill='%23FAF9F6' stroke='%23D8CEC4' stroke-width='1.5' stroke-dasharray='5,5'/><text x='50%' y='240' font-family='Georgia, serif' font-size='22' font-style='italic' fill='%23333333' text-anchor='middle'>Your Artwork Space</text><text x='50%' y='275' font-family='sans-serif' font-size='11' fill='%23777777' text-anchor='middle'>Visual layout will be configured later</text></svg>" alt="Artwork display placeholder" class="hero-img">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Printora Section -->
+      <section class="why-printora">
+        <div class="container">
+          <div class="section-title-center">
+            <h2>Why Choose Printora</h2>
+            <p>We blend modern customization with old-school carpentry to bring your stories to life.</p>
+          </div>
+          <div class="why-grid">
+            <div class="why-card">
+              <div class="why-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <h3>Premium Materials</h3>
+              <p>Certified sustainable hardwoods (oak, walnut, birch) paired with museum-grade acid-free mats.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              </div>
+              <h3>Fast Delivery</h3>
+              <p>Each custom order is assembled immediately and shipped in protective shockproof crates.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <h3>Handcrafted Quality</h3>
+              <p>Dedicated local framers hand-join every frame corner using secret internal fasteners.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </div>
+              <h3>Easy Customization</h3>
+              <p>Live photo filters, 3D border previewing, and interactive room wall visualization.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Artisan Presets Section -->
+      <section class="presets-section" id="presets">
+        <div class="container">
+          <div class="section-title-center">
+            <h2>Curated Artisan Pairings</h2>
+            <p>Stuck? Select a layout styled by our head of interior design, then add your custom image.</p>
+          </div>
+          <div class="presets-grid">
+            <div class="preset-card">
+              <div class="preset-img-wrapper">
+                <div class="frame-wrapper frame-walnut frame-border-md" style="width: 140px; height: 140px;">
+                  <div class="mat-board mat-swatch-cream" style="padding: 15px;">
+                    <div class="mat-bevel">
+                      <div class="photo-canvas-container">
+                        <img src="assets/sample_art_1.png" alt="Nordic Warmth Sample">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="preset-info">
+                <div>
+                  <h3 class="preset-title">The Nordic Warmth</h3>
+                  <p class="preset-desc">Rich solid Walnut frame with warm cream matting. Best for warm organic rooms and family sketches.</p>
+                </div>
+                <div class="preset-footer">
+                  <span class="preset-price">₹2,350</span>
+                  <button class="preset-btn" data-preset="nordic">Select & Configure</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="preset-card">
+              <div class="preset-img-wrapper">
+                <div class="frame-wrapper frame-vintage-gold frame-border-lg" style="width: 130px; height: 160px;">
+                  <div class="mat-board mat-swatch-sand" style="padding: 20px;">
+                    <div class="mat-bevel">
+                      <div class="photo-canvas-container">
+                        <svg viewBox="0 0 100 120" style="width: 100%; height: 100%; object-fit: cover;">
+                          <rect width="100" height="120" fill="#f3efe8"/>
+                          <circle cx="50" cy="50" r="35" fill="#c28269" opacity="0.8"/>
+                          <path d="M20 90 C40 60, 60 60, 80 90 Z" fill="#737d65"/>
+                          <circle cx="70" cy="30" r="10" fill="#c09956"/>
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="preset-info">
+                <div>
+                  <h3 class="preset-title">The Gilded Antique</h3>
+                  <p class="preset-desc">Ornate gilded gold frame paired with sand linen mat. Adds classical elegance to landscape prints.</p>
+                </div>
+                <div class="preset-footer">
+                  <span class="preset-price">₹2,550</span>
+                  <button class="preset-btn" data-preset="antique">Select & Configure</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="preset-card">
+              <div class="preset-img-wrapper">
+                <div class="frame-wrapper frame-metal-black frame-border-sm" style="width: 130px; height: 160px;">
+                  <div class="mat-board mat-swatch-charcoal" style="padding: 10px;">
+                    <div class="mat-bevel">
+                      <div class="photo-canvas-container">
+                        <svg viewBox="0 0 100 120" style="width: 100%; height: 100%; object-fit: cover;">
+                          <rect width="100" height="120" fill="#e9e5df"/>
+                          <path d="M50 40 A18 18 0 0 1 50 76 A18 18 0 0 1 50 40" fill="#6b6862"/>
+                          <path d="M15 105 C15 85, 30 80, 50 80 C70 80, 85 85, 85 105" fill="#6b6862"/>
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="preset-info">
+                <div>
+                  <h3 class="preset-title">The Modernist Studio</h3>
+                  <p class="preset-desc">Ultra-thin black metal frame coupled with charcoal matting. High contrast framing for monochrome photos.</p>
+                </div>
+                <div class="preset-footer">
+                  <span class="preset-price">₹2,100</span>
+                  <button class="preset-btn" data-preset="modernist">Select & Configure</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+      <!-- Customer Reviews Section -->
+      <section class="reviews-section">
+        <div class="container">
+          <div class="section-title-center">
+            <h2>Preserving Life's Milestones</h2>
+            <p>See what families and artists say about our handcrafted custom frame delivery.</p>
+          </div>
+          <div class="reviews-grid">
+            <div class="review-card">
+              <div class="review-header">
+                <div class="avatar">VS</div>
+                <div>
+                  <h4 class="reviewer-name">Vikram Sen</h4>
+                  <div class="verified-tag">✓ Verified Purchase</div>
+                </div>
+              </div>
+              <div class="rating-stars">★★★★★</div>
+              <p class="review-text">"Ordered two walnut frames for our wedding photos. The mitred joints are literally seamless. It smells like real timber, and the packaging was absolutely drop-proof."</p>
+            </div>
+            <div class="review-card">
+              <div class="review-header">
+                <div class="avatar">AM</div>
+                <div>
+                  <h4 class="reviewer-name">Ananya Mehta</h4>
+                  <div class="verified-tag">✓ Verified Purchase</div>
+                </div>
+              </div>
+              <div class="rating-stars">★★★★★</div>
+              <p class="review-text">"The Anti-Glare glass is worth every single rupee. My frame hangs directly opposite a big window and there's zero reflection. The customizer was incredibly easy to use."</p>
+            </div>
+            <div class="review-card">
+              <div class="review-header">
+                <div class="avatar">RK</div>
+                <div>
+                  <h4 class="reviewer-name">Rahul K.</h4>
+                  <div class="verified-tag">✓ Verified Purchase</div>
+                </div>
+              </div>
+              <div class="rating-stars">★★★★★</div>
+              <p class="review-text">"My custom size request (23.5x23.5 inches) was built perfectly. They even warned me my file resolution was slightly low before printing. Exceptional customer support!"</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about-section" id="about">
+        <div class="container about-grid">
+          <div class="about-content">
+            <h2>Preserving the Moments That Define Us</h2>
+            <p class="lead-text">At Printora, we believe that your favorite moments shouldn't live trapped inside a digital screen.</p>
+            <p>Our studio was founded on a simple realization: your home should tell the story of who you are, populated by the faces, places, and memories that bring you joy. That's why we built a digital customizer backed by a traditional wood shop.</p>
+            <p>We don't use plastic frames or toxic glues. Each order is cut, jointed, mat-boarded, and polished by hand by artisans who care deeply about conservation-grade framing. Because a memory worth framing is a memory worth keeping forever.</p>
+            <div class="signature">
+              <span class="founder-title">Printora Craft Collective</span>
+            </div>
+          </div>
+          <div class="about-visual">
+            <div class="story-image-box">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='450' viewBox='0 0 600 450'><rect width='100%' height='100%' fill='%23F8F5F1'/><rect x='150' y='75' width='300' height='300' fill='%23FAF9F6' stroke='%23D8CEC4' stroke-width='1.5' stroke-dasharray='5,5'/><text x='50%' y='215' font-family='Georgia, serif' font-size='20' font-style='italic' fill='%23333333' text-anchor='middle'>Memory Snapshot</text><text x='50%' y='245' font-family='sans-serif' font-size='11' fill='%23777777' text-anchor='middle'>Visual placeholder</text></svg>" alt="Handcrafted frame details">
+              <div class="story-tint"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section (Accordion) -->
+      <section class="faq-section" id="faqs">
+        <div class="container">
+          <div class="section-title-center">
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know about our custom framing workshop and shipping protocols.</p>
+          </div>
+          <div class="faq-accordion-list">
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>How long does shipping take?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>Because every frame is custom-made to your exact dimensions, our carpentry team takes 2-3 business days to build your order. Standard shipping takes an additional 3-5 business days across India. All custom shipments are fully insured against transit breakages.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>Can I upload high-resolution photos?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>Yes! We support JPG and PNG files up to 50MB. Our system will analyze your upload resolution and provide an instant quality rating, suggesting the maximum optimal print size for your image's pixel density.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>Which frame material should I choose?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>For a warm, classic look, choose Walnut or Oak hardwoods. Matte Black is ideal for high-contrast modern walls, and Brushed Gold adds a touch of gallery-tier luxury. If you have an ultra-modern workspace, our Frameless Acrylic standoff sheets offer a striking look.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>What if my image quality is low?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>Our AI Quality Checker in the Custom Builder will alert you if your file size is too low. In case you checkout with a low-res image, our prepress team will contact you before printing to recommend size adjustments or ask for a higher resolution file.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>Do you deliver internationally?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-content">
+                <p>Yes, we ship globally! Shipping rates vary based on weight and dimensions. You can get an instant international shipping quote by contacting our bulk order and support desk at contact@printoraframes.com.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-form-box">
+            <h3>Get in Touch</h3>
+            <p>Have custom sizes, bulk events, or questions about archival printing? Send us a message.</p>
+            <form id="main-contact-form">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" required placeholder="Aarav Sharma">
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" required placeholder="aarav@gmail.com">
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" rows="5" required placeholder="Tell us about your framing project..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="margin-top:10px;">Send Message</button>
+            </form>
+          </div>
+          
+          <div class="contact-info-box">
+            <h3>Our Workshop</h3>
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <h4>Address</h4>
+                <p>Printora Artisan Workshop, Okhla Industrial Area Phase-III, New Delhi, India</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📞</span>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 98765 43210 (Mon-Sat, 9:00 AM - 7:00 PM)</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">✉</span>
+              <div>
+                <h4>Email</h4>
+                <p>contact@printoraframes.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">⏰</span>
+              <div>
+                <h4>Hours</h4>
+                <p>Mon - Sat: 9:00 AM - 7:00 PM (Closed Sundays)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+
+    <!-- ==================== VIEW 2: SHOP PAGE ==================== -->
+    <div id="shop-view" class="view-section">
+      <div class="container shop-container">
+        
+        <div class="shop-hero">
+          <h2>Shop Curated Wall Art</h2>
+          <p>Carefully selected photographic prints matched with artisan frame configurations. Ready to hang, or fully customizable.</p>
+        </div>
+
+        <div class="shop-layout">
+          <!-- Sidebar Categories -->
+          <div class="shop-sidebar">
+            <h3 class="sidebar-title">Categories</h3>
+            <ul class="category-list" id="shop-categories">
+              <li class="active" data-category="all">All Styles</li>
+              <li data-category="family">Family Frames</li>
+              <li data-category="wedding">Wedding Frames</li>
+              <li data-category="pet">Pet Portraits</li>
+              <li data-category="travel">Travel Memories</li>
+              <li data-category="graduation">Graduation</li>
+              <li data-category="baby">Baby Memories</li>
+              <li data-category="nature">Nature</li>
+              <li data-category="minimal">Minimal Art</li>
+              <li data-category="canvas">Canvas Prints</li>
+            </ul>
+
+            <div class="sidebar-promo">
+              <h4>Gift Printing</h4>
+              <p>Add a personalized message and elegant gift wrap to any frame during checkout.</p>
+            </div>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="shop-products-wrapper">
+            <div class="shop-filter-bar">
+              <span id="shop-count-text">Showing 9 curated options</span>
+            </div>
+            
+            <div class="products-grid-catalog" id="catalog-grid">
+              <!-- Rendered Dynamically by JS -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- ==================== VIEW 3: CUSTOM STUDIO BUILDER ==================== -->
+    <div id="studio-view" class="view-section">
+      
+      <!-- Studio Hero Title -->
+      <section class="studio-hero-title">
+        <div class="container">
+          <h2>Handcrafted Custom Frame Builder</h2>
+          <p>Design your framing package online. Watch sizes and textures render in real time.</p>
+        </div>
+      </section>
+
+      <!-- Main customizer work area -->
+      <main class="container studio-grid" id="studio">
+        
+        <!-- Left Column: Interactive Frame Preview -->
+        <div class="preview-panel">
+          
+          <!-- Mode Selector tabs -->
+          <div class="preview-view-toggle">
+            <button class="view-btn active" id="view-studio-btn">Studio View</button>
+            <button class="view-btn" id="view-room-btn">See in Room</button>
+            <button class="view-btn" id="view-compare-btn">Compare Styles</button>
+          </div>
+          
+          <!-- Mode A: Studio Customizer Canvas -->
+          <div class="framing-workspace" id="studio-workspace">
+            
+            <!-- Live customizer frame -->
+            <div class="frame-wrapper frame-walnut frame-border-md" id="live-frame">
+              <div class="mat-board mat-swatch-white" id="live-mat">
+                <div class="mat-bevel">
+                  <div class="photo-canvas-container" id="photo-canvas">
+                    <img src="assets/sample_art_1.png" alt="Live custom preview" class="photo-preview" id="preview-image">
+                    <div class="glass-reflection" id="glass-glare"></div>
+                    <div class="acrylic-studs" id="acrylic-studs" style="display: none;">
+                      <div class="stud top-left"></div>
+                      <div class="stud top-right"></div>
+                      <div class="stud bottom-left"></div>
+                      <div class="stud bottom-right"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Crop/Adjust Instructions overlay -->
+            <div class="crop-hint" id="crop-hint-text">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              Drag photo to crop / position inside frame
+            </div>
+            
+          </div>
+          
+          <!-- Image Adjust Tool Bar (Rotation, Brightness, Contrast, Saturation) -->
+          <div class="image-adjust-toolbar" id="adjust-toolbar">
+            <div class="adjust-row">
+              <button class="small-btn" id="zoom-out-btn" title="Zoom Out">-</button>
+              <div class="adjust-control-group">
+                <label>Zoom</label>
+                <input type="range" id="zoom-slider" min="0.1" max="3" step="0.05" value="1">
+              </div>
+              <button class="small-btn" id="zoom-in-btn" title="Zoom In">+</button>
+              
+              <button class="small-btn" id="rotate-left" title="Rotate CCW">⟲</button>
+              <button class="small-btn" id="rotate-right" title="Rotate CW">⟳</button>
+            </div>
+            
+            <div class="sliders-subgrid">
+              <div class="slider-group">
+                <label>Brightness</label>
+                <input type="range" id="filter-brightness" min="50" max="150" value="100">
+              </div>
+              <div class="slider-group">
+                <label>Contrast</label>
+                <input type="range" id="filter-contrast" min="50" max="150" value="100">
+              </div>
+              <div class="slider-group">
+                <label>Saturation</label>
+                <input type="range" id="filter-saturation" min="0" max="200" value="100">
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Quality Checker Notification Banner -->
+          <div class="quality-checker-banner" id="quality-checker-alert">
+            <span class="status-indicator"></span>
+            <p id="quality-alert-text">Analyzing image resolution...</p>
+          </div>
+
+          <!-- Mode B: Room Mockup Visualizer -->
+          <div class="room-visualizer-container" id="room-workspace" style="background-image: url('assets/room_living.png');">
+            <div class="room-selector">
+              <button class="room-select-btn active" data-room="living">Living Room</button>
+              <button class="room-select-btn" data-room="bedroom">Bedroom</button>
+              <button class="room-select-btn" data-room="office">Office</button>
+              <button class="room-select-btn" data-room="hallway">Hallway</button>
+            </div>
+            
+            <div class="room-frame-positioner" id="room-frame-positioner">
+              <div class="frame-wrapper frame-walnut frame-border-md" id="room-frame-clone">
+                <div class="mat-board mat-swatch-white" id="room-mat-clone">
+                  <div class="mat-bevel">
+                    <div class="photo-canvas-container">
+                      <img src="assets/sample_art_1.png" alt="Room preview copy" class="photo-preview" id="room-image-clone">
+                      <div class="glass-reflection" id="room-glass-clone"></div>
+                      <div class="acrylic-studs" id="room-acrylic-studs" style="display: none;">
+                        <div class="stud top-left"></div>
+                        <div class="stud top-right"></div>
+                        <div class="stud bottom-left"></div>
+                        <div class="stud bottom-right"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="room-zoom-panel">
+              <label>Room Scale</label>
+              <input type="range" id="room-zoom-slider" min="0.15" max="0.9" step="0.02" value="0.4">
+            </div>
+            
+            <div class="room-helper-text">Drag the frame to position it on the wall</div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Framing Configurations Panel -->
+        <div class="config-panel">
+          
+          <!-- Upload Box -->
+          <div class="upload-container">
+            <div class="upload-box" id="upload-box">
+              <div class="upload-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+              </div>
+              <p>Upload Your Photo</p>
+              <span>Drag & drop, click to browse, or select from Drive</span>
+              <input type="file" id="photo-upload" accept="image/*">
+            </div>
+            <div class="drive-options-row">
+              <button class="drive-btn" id="drive-upload-mock">☁ Upload from Google Drive</button>
+            </div>
+            
+            <div class="upload-divider">Or choose sample art</div>
+            
+            <div class="sample-photos">
+              <button class="sample-photo-btn active" id="sample-art-btn-1" data-art="assets/sample_art_1.png">
+                <img src="assets/sample_art_1.png" alt="Muted Leaf">
+              </button>
+              <button class="sample-photo-btn" id="sample-art-btn-2" data-art="abstract">
+                <svg viewBox="0 0 100 100" style="width: 100%; height: 100%; object-fit: cover;">
+                  <rect width="100" height="100" fill="#f3efe8"/>
+                  <circle cx="50" cy="50" r="35" fill="#c28269" opacity="0.8"/>
+                  <path d="M20 70 C40 40, 60 40, 80 70 Z" fill="#737d65"/>
+                  <circle cx="70" cy="30" r="10" fill="#c09956"/>
+                </svg>
+              </button>
+              <button class="sample-photo-btn" id="sample-art-btn-3" data-art="portrait">
+                <svg viewBox="0 0 100 100" style="width: 100%; height: 100%; object-fit: cover;">
+                  <rect width="100" height="100" fill="#e9e5df"/>
+                  <path d="M50 30 A18 18 0 0 1 50 66 A18 18 0 0 1 50 30" fill="#6b6862"/>
+                  <path d="M15 90 C15 70, 30 65, 50 65 C70 65, 85 70, 85 90" fill="#6b6862"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Orientation selector -->
+          <div class="config-section">
+            <div class="config-section-title">
+              <h3>Orientation</h3>
+            </div>
+            <div class="toggle-group" id="orientation-toggle-group">
+              <button class="toggle-btn active" data-orientation="portrait">Portrait</button>
+              <button class="toggle-btn" data-orientation="landscape">Landscape</button>
+              <button class="toggle-btn" data-orientation="square">Square</button>
+            </div>
+          </div>
+
+          <!-- Sizing Selection -->
+          <div class="config-section">
+            <div class="config-section-title">
+              <h3>Choose Sizing</h3>
+              <span id="summary-size">12" × 12"</span>
+            </div>
+            
+            <div class="size-grid" id="size-options-grid">
+              <div class="size-option" data-size="A5" data-width="6" data-height="8" data-baseprice="800">
+                <div class="size-label">A5</div>
+                <div class="size-dims">6" × 8" Small</div>
+              </div>
+              <div class="size-option" data-size="A4" data-width="8" data-height="11" data-baseprice="1100">
+                <div class="size-label">A4</div>
+                <div class="size-dims">8" × 11" Classic</div>
+              </div>
+              <div class="size-option" data-size="A3" data-width="11" data-height="16" data-baseprice="1700">
+                <div class="size-label">A3</div>
+                <div class="size-dims">11" × 16" Gallery</div>
+              </div>
+              <div class="size-option" data-size="8x10" data-width="8" data-height="10" data-baseprice="1200">
+                <div class="size-label">8" × 10"</div>
+                <div class="size-dims">Desktop Frame</div>
+              </div>
+              <div class="size-option active" data-size="12x12" data-width="12" data-height="12" data-baseprice="1600">
+                <div class="size-label">12" × 12"</div>
+                <div class="size-dims">Square Art</div>
+              </div>
+              <div class="size-option" data-size="12x18" data-width="12" data-height="18" data-baseprice="2100">
+                <div class="size-label">12" × 18"</div>
+                <div class="size-dims">Poster Frame</div>
+              </div>
+              <div class="size-option" data-size="16x20" data-width="16" data-height="20" data-baseprice="2900">
+                <div class="size-label">16" × 20"</div>
+                <div class="size-dims">Wall Statement</div>
+              </div>
+              <div class="size-option" data-size="18x24" data-width="18" data-height="24" data-baseprice="3400">
+                <div class="size-label">18" × 24"</div>
+                <div class="size-dims">Art Exhibition</div>
+              </div>
+              <div class="size-option" data-size="24x36" data-width="24" data-height="36" data-baseprice="4500">
+                <div class="size-label">24" × 36"</div>
+                <div class="size-dims">Grand Foyer</div>
+              </div>
+            </div>
+
+            <!-- Custom Sizing checkbox toggle -->
+            <div class="custom-checkbox-row">
+              <input type="checkbox" id="custom-size-toggle">
+              <label for="custom-size-toggle">Use Custom Sizing (Inches)</label>
+            </div>
+
+            <div class="custom-size-controls" id="custom-dimensions-sliders" style="display: none;">
+              <div class="slider-header">
+                <span>Custom Width</span>
+                <span id="custom-width-val" class="slider-val">12 in</span>
+              </div>
+              <input type="range" min="6" max="48" step="1" value="12" class="mat-slider" id="custom-width-slider">
+              
+              <div class="slider-header" style="margin-top: 15px;">
+                <span>Custom Height</span>
+                <span id="custom-height-val" class="slider-val">12 in</span>
+              </div>
+              <input type="range" min="6" max="48" step="1" value="12" class="mat-slider" id="custom-height-slider">
+            </div>
+          </div>
+
+          <!-- Frame Styles & Materials -->
+          <div class="config-section">
+            <div class="config-section-title">
+              <h3>Frame Materials & Style</h3>
+              <span id="summary-style">Classic Walnut</span>
+            </div>
+            
+            <div class="styles-list">
+              <div>
+                <div class="style-category-title">Solid Artisan Woods</div>
+                <div class="style-options">
+                  <div class="style-option active" data-style="walnut" data-price="750" data-name="Classic Walnut">
+                    <div class="style-swatch swatch-walnut"></div>
+                    <div class="style-name">Walnut</div>
+                  </div>
+                  <div class="style-option" data-style="oak" data-price="650" data-name="Warm Oak">
+                    <div class="style-swatch swatch-oak"></div>
+                    <div class="style-name">Oak</div>
+                  </div>
+                  <div class="style-option" data-style="birch" data-price="550" data-name="Light Birch">
+                    <div class="style-swatch swatch-birch"></div>
+                    <div class="style-name">Birch</div>
+                  </div>
+                  <div class="style-option" data-style="rustic" data-price="800" data-name="Rustic Driftwood">
+                    <div class="style-swatch swatch-rustic"></div>
+                    <div class="style-name">Rustic</div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="style-category-title">Modern Gallery Metal</div>
+                <div class="style-options">
+                  <div class="style-option" data-style="metal-black" data-price="500" data-name="Matte Black Metal">
+                    <div class="style-swatch swatch-metal-black"></div>
+                    <div class="style-name">Matte Black</div>
+                  </div>
+                  <div class="style-option" data-style="metal-white" data-price="500" data-name="Matte White Metal">
+                    <div class="style-swatch swatch-metal-white"></div>
+                    <div class="style-name">Matte White</div>
+                  </div>
+                  <div class="style-option" data-style="metal-gold" data-price="700" data-name="Brass Gold">
+                    <div class="style-swatch swatch-metal-gold"></div>
+                    <div class="style-name">Golden</div>
+                  </div>
+                  <div class="style-option" data-style="metal-silver" data-price="600" data-name="Brushed Silver">
+                    <div class="style-swatch swatch-metal-silver"></div>
+                    <div class="style-name">Silver</div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="style-category-title">Specialty Standoffs</div>
+                <div class="style-options" style="grid-template-columns:1fr;">
+                  <div class="style-option" data-style="acrylic" data-price="900" data-name="Premium Acrylic Stand">
+                    <div class="style-swatch swatch-acrylic"></div>
+                    <div class="style-name">Premium Frameless Acrylic Stand</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Frame thickness setting -->
+            <div class="submenu-select-row" style="margin-top: 15px;">
+              <label>Frame Thickness</label>
+              <select id="frame-thickness">
+                <option value="thin">Thin (10mm)</option>
+                <option value="medium" selected>Medium (20mm)</option>
+                <option value="thick">Thick (32mm)</option>
+              </select>
+            </div>
+
+            <!-- Frame texture setting -->
+            <div class="submenu-select-row" style="margin-top: 10px;">
+              <label>Frame Texture</label>
+              <select id="frame-texture">
+                <option value="smooth" selected>Smooth Sanded</option>
+                <option value="rustic">Textured Rustic</option>
+                <option value="matte">Refined Matte</option>
+                <option value="glossy">Polished Glossy</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Mat Board & Mount options -->
+          <div class="config-section">
+            <div class="config-section-title">
+              <h3>Mat Board / Mount Options</h3>
+              <span id="summary-mat">1.5" White Mat</span>
+            </div>
+            
+            <div class="mat-config">
+              <!-- Toggle mount selector -->
+              <div class="submenu-select-row">
+                <label>Mount Style</label>
+                <select id="mat-mount-type">
+                  <option value="white" selected>White Mat Board</option>
+                  <option value="black">Black Mat Board</option>
+                  <option value="custom">Custom Color Mat Board</option>
+                  <option value="none">No Mat (Full Print Fit)</option>
+                </select>
+              </div>
+
+              <div class="custom-color-picker-row" id="mat-custom-color-row" style="display:none; margin-top: 10px;">
+                <label>Choose Color</label>
+                <input type="color" id="mat-custom-color-input" value="#D8E3D3">
+              </div>
+              
+              <div class="mat-slider-container" id="mat-slider-wrap" style="margin-top: 10px;">
+                <div class="slider-header">
+                  <span>Mat Board Width</span>
+                  <span class="slider-val" id="mat-width-val">1.5 in</span>
+                </div>
+                <input type="range" min="0.5" max="3.5" step="0.5" value="1.5" class="mat-slider" id="mat-width-slider">
+              </div>
+            </div>
+          </div>
+
+          <!-- Border Options -->
+          <div class="config-section">
+            <div class="config-section-title">
+              <h3>Print Borders</h3>
+              <span id="summary-border">No Border</span>
+            </div>
+            <div class="border-controls">
+              <div class="submenu-select-row">
+                <label>Border Style</label>
+                <select id="border-style-select">
+                  <option value="none" selected>No Border</option>
+                  <option value="white">White Border</option>
+                  <option value="black">Black Border</option>
+                  <option value="cream">Cream Border</option>
+                  <option value="custom">Custom Color Border</option>
+                </select>
+              </div>
+
+              <div class="custom-color-picker-row" id="border-custom-color-row" style="display:none; margin-top: 10px;">
+                <label>Choose Color</label>
+                <input type="color" id="border-custom-color-input" value="#FAF9F6">
+              </div>
+
+              <div class="mat-slider-container" id="border-slider-wrap" style="display:none; margin-top: 10px;">
+                <div class="slider-header">
+                  <span>Border Thickness</span>
+                  <span class="slider-val" id="border-width-val">0.25 in</span>
+                </div>
+                <input type="range" min="0.1" max="1.5" step="0.05" value="0.25" class="mat-slider" id="border-width-slider">
+              </div>
+            </div>
+          </div>
+
+          <!-- Glass Type Selection -->
+          <div class="config-section">
+            <div class="config-section-title">
+              <h3>Glass Covering</h3>
+              <span id="summary-glass">Standard Acrylic</span>
+            </div>
+            
+            <div class="glass-grid">
+              <div class="glass-option active" data-glass="standard" data-price="0">
+                <div class="glass-info">
+                  <span class="glass-name">Gallery Acrylic Shield</span>
+                  <span class="glass-desc">Ultra-clear, scratch-proof acrylic sheet.</span>
+                </div>
+                <span class="glass-price-addon">Free</span>
+              </div>
+              
+              <div class="glass-option" data-glass="premium" data-price="250">
+                <div class="glass-info">
+                  <span class="glass-name">Premium Float Glass</span>
+                  <span class="glass-desc">Authentic heavyweight glass pane. Extra bright.</span>
+                </div>
+                <span class="glass-price-addon">+ ₹250</span>
+              </div>
+
+              <div class="glass-option" data-glass="glare-free" data-price="450">
+                <div class="glass-info">
+                  <span class="glass-name">Museum Anti-Glare Glass</span>
+                  <span class="glass-desc">Double-sided anti-reflective coating. recommended.</span>
+                </div>
+                <span class="glass-price-addon">+ ₹450</span>
+              </div>
+
+              <div class="glass-option" data-glass="uv" data-price="350">
+                <div class="glass-info">
+                  <span class="glass-name">99% UV Conservation Glass</span>
+                  <span class="glass-desc">Shields print colors from fading under direct sun.</span>
+                </div>
+                <span class="glass-price-addon">+ ₹350</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Price Summary & Checkout Action -->
+          <div class="purchase-section">
+            <div class="price-summary">
+              <div class="price-details">
+                <span class="price-title">Estimated Price</span>
+                <span class="price-breakdown" id="price-breakdown-text">Base: ₹1600 + Frame: ₹750</span>
+              </div>
+              <span class="total-price" id="total-price-display">₹2,350</span>
+            </div>
+            
+            <div class="studio-action-row">
+              <button class="add-to-cart-btn" id="add-to-cart-btn" style="flex: 2;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Add Frame to Cart
+              </button>
+              
+              <!-- Save design button -->
+              <button class="secondary-icon-btn" id="save-design-btn" title="Save custom layout configuration">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+
+
+    <!-- ==================== VIEW 3.5: ARTIST & SIGNATURE COLLECTION ==================== -->
+    <div id="signature-view" class="view-section">
+      
+      <!-- Gallery Page Title -->
+      <section class="studio-hero-title">
+        <div class="container">
+          <h2>Printora Signature Collections</h2>
+          <p>Explore premium ready-framed original artwork licensed directly from independent creators. Every piece includes a signed Certificate of Authenticity.</p>
+        </div>
+      </section>
+
+      <div class="container shop-container" style="padding-top: 10px;">
+        
+        <!-- Filters Toolbar -->
+        <div class="shop-filter-bar" style="display:flex; flex-wrap:wrap; gap:12px; border-bottom:1px solid var(--border-color); padding-bottom:16px; margin-bottom:30px; align-items:center;">
+          <span style="font-weight:600; color:var(--text-primary);">Filter Artwork:</span>
+          
+          <select id="filter-artist" style="font-family:var(--font-sans); padding:8px 12px; border:1px solid var(--border-color); border-radius:4px; font-size:12px; background-color:var(--bg-primary); color:var(--text-primary);">
+            <option value="all">All Artists</option>
+            <option value="art_1">Aarav Dev</option>
+            <option value="art_2">Ananya Sen</option>
+            <option value="art_3">Vihaan Mehta</option>
+          </select>
+          
+          <select id="filter-art-style" style="font-family:var(--font-sans); padding:8px 12px; border:1px solid var(--border-color); border-radius:4px; font-size:12px; background-color:var(--bg-primary); color:var(--text-primary);">
+            <option value="all">All Art Styles</option>
+            <option value="watercolor">Watercolor</option>
+            <option value="illustration">Digital Illustration</option>
+            <option value="sketch">Pencil Sketch</option>
+          </select>
+
+          <select id="filter-art-category" style="font-family:var(--font-sans); padding:8px 12px; border:1px solid var(--border-color); border-radius:4px; font-size:12px; background-color:var(--bg-primary); color:var(--text-primary);">
+            <option value="all">All Categories</option>
+            <option value="landscape">Nature & Landscapes</option>
+            <option value="minimalist">Minimalist / Abstract</option>
+            <option value="sketch-port">Graphite & Charcoal</option>
+          </select>
+
+          <select id="filter-art-orientation" style="font-family:var(--font-sans); padding:8px 12px; border:1px solid var(--border-color); border-radius:4px; font-size:12px; background-color:var(--bg-primary); color:var(--text-primary);">
+            <option value="all">All Orientations</option>
+            <option value="portrait">Portrait</option>
+            <option value="landscape">Landscape</option>
+            <option value="square">Square</option>
+          </select>
+
+          <button id="clear-signature-filters" style="font-family:var(--font-sans); font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.5px; border:none; background:transparent; color:var(--accent-clay); cursor:pointer;">Clear Filters</button>
+          
+          <span style="margin-left:auto; font-size:12px; color:var(--text-secondary);" id="signature-count-text">Showing 6 signed artworks</span>
+        </div>
+
+        <!-- Artwork responsive grid -->
+        <div class="products-grid-catalog" id="artist-catalog-grid">
+          <!-- Loaded dynamically via app.js -->
+        </div>
+
+        <!-- Meet the Artists Section -->
+        <div class="meet-artists-section" style="margin-top: 80px; border-top: 1px solid var(--border-color); padding-top: 60px;">
+          <div class="section-title-center" style="margin-bottom: 40px; text-align: center;">
+            <h2 style="font-family: var(--font-serif); font-size: 28px; color: var(--text-primary);">Meet the Printora Artists</h2>
+            <p style="font-size: 14px; color: var(--text-secondary); max-width: 600px; margin: 8px auto 0;">Learn about the independent Indian creators licensing their artwork for Printora Signature collections.</p>
+          </div>
+
+          <div class="reviews-grid" id="artists-profiles-list">
+            <!-- Loaded dynamically or statically -->
+            <div class="review-card" style="display:flex; flex-direction:column; align-items:center; text-align:center; padding:35px 24px;">
+              <div class="avatar" style="width:70px; height:70px; font-size:24px; margin-bottom:15px; background-color:var(--accent-sage-dark);">AD</div>
+              <h4 style="font-family:var(--font-serif); font-size:18px; margin-bottom:4px; color:var(--text-primary);">Aarav Dev</h4>
+              <span style="font-size:11px; font-weight:600; color:var(--accent-clay); text-transform:uppercase; letter-spacing:0.5px; margin-bottom:12px;">Watercolor Landscapes • Dehradun</span>
+              <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.6; margin-bottom:16px;">Capturing the mist and textures of the Himalayan valleys using hand-ground natural watercolors on cold-press handmade paper.</p>
+              <button class="saved-design-btn apply filter-artist-btn" data-artist="art_1" style="font-size:10px; padding:6px 12px;">View Collection</button>
+            </div>
+
+            <div class="review-card" style="display:flex; flex-direction:column; align-items:center; text-align:center; padding:35px 24px;">
+              <div class="avatar" style="width:70px; height:70px; font-size:24px; margin-bottom:15px; background-color:var(--accent-clay);">AS</div>
+              <h4 style="font-family:var(--font-serif); font-size:18px; margin-bottom:4px; color:var(--text-primary);">Ananya Sen</h4>
+              <span style="font-size:11px; font-weight:600; color:var(--accent-clay); text-transform:uppercase; letter-spacing:0.5px; margin-bottom:12px;">Digital Illustration • Kolkata</span>
+              <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.6; margin-bottom:16px;">Exploring warm terracotta shapes, linen textures, and minimal botanical illustrations that bring modern comfort into interior walls.</p>
+              <button class="saved-design-btn apply filter-artist-btn" data-artist="art_2" style="font-size:10px; padding:6px 12px;">View Collection</button>
+            </div>
+
+            <div class="review-card" style="display:flex; flex-direction:column; align-items:center; text-align:center; padding:35px 24px;">
+              <div class="avatar" style="width:70px; height:70px; font-size:24px; margin-bottom:15px; background-color:var(--accent-sage-dark);">VM</div>
+              <h4 style="font-family:var(--font-serif); font-size:18px; margin-bottom:4px; color:var(--text-primary);">Vihaan Mehta</h4>
+              <span style="font-size:11px; font-weight:600; color:var(--accent-clay); text-transform:uppercase; letter-spacing:0.5px; margin-bottom:12px;">Fine Art Sketching • Mumbai</span>
+              <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.6; margin-bottom:16px;">Recreating structural symmetry, shadows, and graphite textures using fine-line technical pens and charcoal dust sketching details.</p>
+              <button class="saved-design-btn apply filter-artist-btn" data-artist="art_3" style="font-size:10px; padding:6px 12px;">View Collection</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- ==================== VIEW 4: SIDE-BY-SIDE COMPARE ==================== -->
+    <div id="compare-view" class="view-section">
+      <div class="container compare-container">
+        
+        <div class="compare-header">
+          <h2>Compare Frame Combinations</h2>
+          <p>Experiment with alternative frame options side-by-side to make the perfect choice.</p>
+          <button class="btn btn-secondary" id="compare-exit-btn">Return to customizer</button>
+        </div>
+
+        <div class="compare-grid">
+          <!-- Column Frame A (Current Customizer configuration) -->
+          <div class="compare-col" id="compare-col-a">
+            <h3>Configuration A (Primary)</h3>
+            <div class="compare-preview-box">
+              <div class="frame-wrapper" id="compare-frame-a">
+                <div class="mat-board" id="compare-mat-a">
+                  <div class="mat-bevel">
+                    <div class="photo-canvas-container">
+                      <img src="assets/sample_art_1.png" alt="A Preview" class="photo-preview" id="compare-img-a">
+                      <div class="glass-reflection" id="compare-glass-a"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="compare-details-box" id="compare-details-a">
+              <!-- Rendered Dynamically -->
+            </div>
+          </div>
+
+          <!-- Column Frame B (Alternative comparison layout) -->
+          <div class="compare-col" id="compare-col-b">
+            <h3>Configuration B (Alternative)</h3>
+            <div class="compare-preview-box">
+              <div class="frame-wrapper" id="compare-frame-b">
+                <div class="mat-board" id="compare-mat-b">
+                  <div class="mat-bevel">
+                    <div class="photo-canvas-container">
+                      <img src="assets/sample_art_1.png" alt="B Preview" class="photo-preview" id="compare-img-b">
+                      <div class="glass-reflection" id="compare-glass-b"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Frame B adjustment selectors -->
+            <div class="compare-selectors-group">
+              <div class="form-group">
+                <label>Frame Material</label>
+                <select id="compare-material-select-b">
+                  <option value="walnut">Classic Walnut</option>
+                  <option value="oak">Warm Oak</option>
+                  <option value="birch">Light Birch</option>
+                  <option value="rustic">Rustic Driftwood</option>
+                  <option value="metal-black">Matte Black Metal</option>
+                  <option value="metal-gold">Brass Gold</option>
+                  <option value="metal-silver">Brushed Silver</option>
+                  <option value="acrylic">Acrylic Stand</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Mat Board Color</label>
+                <select id="compare-mat-select-b">
+                  <option value="white">White Mat</option>
+                  <option value="cream">Cream Mat</option>
+                  <option value="sand">Sand Linen</option>
+                  <option value="sage">Muted Sage</option>
+                  <option value="charcoal">Charcoal Mat</option>
+                  <option value="none">No Mat</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Print Sizing</label>
+                <select id="compare-size-select-b">
+                  <option value="A5">A5 (6"x8")</option>
+                  <option value="A4">A4 (8"x11")</option>
+                  <option value="A3">A3 (11"x16")</option>
+                  <option value="8x10">8"x10"</option>
+                  <option value="12x12" selected>12"x12"</option>
+                  <option value="12x18">12"x18"</option>
+                  <option value="16x20">16"x20"</option>
+                  <option value="24x36">24"x36"</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="compare-details-box" id="compare-details-b">
+              <!-- Rendered Dynamically -->
+            </div>
+
+            <button class="btn btn-primary" id="compare-adopt-b" style="width:100%; margin-top: 15px;">Use Layout B in customizer</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- ==================== VIEW 5: USER ACCOUNT / TRACKING ==================== -->
+    <div id="account-view" class="view-section">
+      <div class="container account-container">
+        
+        <div class="account-grid">
+          <!-- Left side: User saved list -->
+          <div class="account-saved-designs">
+            <h2>Your Account Dashboard</h2>
+            <p>Welcome back, Aarav. View your saved layouts and frame designs.</p>
+            
+            <h3 style="margin-top:30px; margin-bottom:15px; font-family:var(--font-sans); font-weight:600;">Saved Frame Configurations</h3>
+            <div class="saved-designs-list" id="saved-designs-list">
+              <!-- Rendered dynamically -->
+              <p class="no-designs-message">You have no saved custom configurations yet.</p>
+            </div>
+          </div>
+
+          <!-- Right side: Order status tracker -->
+          <div class="account-tracking">
+            <h3>Track Your Printora Frame</h3>
+            <p>Enter your 8-digit Order ID (printed on your invoice receipt) to see carpentry workshop progress.</p>
+            
+            <div class="tracking-search-row">
+              <input type="text" id="order-tracking-search-input" placeholder="PR-123456" maxlength="9">
+              <button class="btn btn-primary" id="order-tracking-search-btn">Search Status</button>
+            </div>
+
+            <div class="tracking-status-display" id="tracking-status-display" style="display:none;">
+              <!-- Dynamic updates -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- ==================== VIEW 6: ADMIN DASHBOARD ==================== -->
+    <div id="admin-view" class="view-section">
+      <div class="container admin-container">
+        
+        <div class="admin-header">
+          <h2>Printora Workshop Control Desk</h2>
+          <p>View sales performance, adjust prices, edit catalog items, and advance order assembly states.</p>
+          <button class="btn btn-secondary" id="admin-exit-btn">Return to Studio</button>
+        </div>
+
+        <!-- Metrics widgets -->
+        <div class="admin-metrics-grid">
+          <div class="metric-card">
+            <h4>Sales Revenue</h4>
+            <div class="val" id="admin-total-sales-display">₹4,950</div>
+            <span class="sub text-sage">100% simulated</span>
+          </div>
+          <div class="metric-card">
+            <h4>Active Orders</h4>
+            <div class="val" id="admin-orders-count-display">2</div>
+            <span class="sub text-sage">Including checkout submissions</span>
+          </div>
+          <div class="metric-card">
+            <h4>Pending Frames</h4>
+            <div class="val">3</div>
+            <span class="sub text-clay">Workshop assembly pipeline</span>
+          </div>
+          <div class="metric-card">
+            <h4>Pricing Modifier</h4>
+            <div class="val" id="pricing-multiplier-text">1.0x</div>
+            <span class="sub">Dynamic surge multiplier</span>
+          </div>
+        </div>
+
+        <div class="admin-workspace-split">
+          <!-- Adjust Catalog Base Prices -->
+          <div class="admin-controls-box">
+            <h3>Adjust Base Pricing Rates</h3>
+            <p>Modify basic parameters. Changes propagate directly to Customizer calculator formulas.</p>
+            
+            <div class="form-group" style="margin-top:15px;">
+              <label>Promo Pricing Factor (Surge / Discount)</label>
+              <input type="range" id="price-multiplier-slider" min="0.8" max="1.5" step="0.05" value="1.0">
+            </div>
+
+            <div class="admin-item-adjuster-table">
+              <div class="table-row header">
+                <span>Customizer Option</span>
+                <span>Base Price Premium</span>
+              </div>
+              <div class="table-row">
+                <span>Standard A5 Size</span>
+                <input type="number" class="admin-price-input" data-option="size-A5" value="800">
+              </div>
+              <div class="table-row">
+                <span>Standard A4 Size</span>
+                <input type="number" class="admin-price-input" data-option="size-A4" value="1100">
+              </div>
+              <div class="table-row">
+                <span>Standard A3 Size</span>
+                <input type="number" class="admin-price-input" data-option="size-A3" value="1700">
+              </div>
+              <div class="table-row">
+                <span>Walnut Frame Style</span>
+                <input type="number" class="admin-price-input" data-option="frame-walnut" value="750">
+              </div>
+              <div class="table-row">
+                <span>Gilded Gold Frame Style</span>
+                <input type="number" class="admin-price-input" data-option="frame-vintage-gold" value="950">
+              </div>
+            </div>
+            
+            <button class="btn btn-primary" id="save-pricing-changes-btn" style="width:100%; margin-top: 15px;">Apply Catalog Price Rules</button>
+          </div>
+
+          <!-- Active Orders List table -->
+          <div class="admin-orders-box">
+            <h3>Active Workshop Orders</h3>
+            <table class="admin-orders-table">
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer</th>
+                  <th>Payment</th>
+                  <th>Amount</th>
+                  <th>Assembly State</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="admin-orders-tbody">
+                <!-- Managed dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <h3>Printora Studio</h3>
+        <p>A calm, human-designed photo customizer and custom wood frame studio. Dedicated to archival cotton mats, authentic sustain timbers, and family memories.</p>
+        
+        <!-- Newsletter signup -->
+        <div class="newsletter-box">
+          <h4>Join Our Newsletter</h4>
+          <p>Get framing layout suggestions and design features.</p>
+          <div class="newsletter-row">
+            <input type="email" placeholder="email@address.com" id="newsletter-email">
+            <button id="newsletter-submit-btn">Join</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Shop Directory</h4>
+        <ul>
+          <li><a href="#" class="shop-link-cat" data-cat="family">Family Frames</a></li>
+          <li><a href="#" class="shop-link-cat" data-cat="wedding">Wedding Frames</a></li>
+          <li><a href="#" class="shop-link-cat" data-cat="pet">Pet Portraits</a></li>
+          <li><a href="#" class="shop-link-cat" data-cat="travel">Travel Memories</a></li>
+          <li><a href="#" class="shop-link-cat" data-cat="minimal">Minimalist Art</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Help & Support</h4>
+        <ul>
+          <li><a href="#faqs">FAQs</a></li>
+          <li><a href="#contact">Contact Support</a></li>
+          <li><a href="#" id="bulk-order-trigger-footer">Bulk Order Pricing</a></li>
+          <li><a href="#" id="gift-card-trigger">Gift Cards / Vouchers</a></li>
+          <li><a href="#" id="terms-trigger">Policies & Guarantee</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Printora Studio Custom Framing. All rights reserved.</p>
+      <div class="social-row">
+        <span>Instagram</span> • <span>Pinterest</span> • <span>Facebook</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Slide-out Drawer -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="close-cart-btn" id="close-cart-btn" aria-label="Close Cart">&times;</button>
+    </div>
+    
+    <div class="cart-items-list" id="cart-items-list">
+      <!-- Dynamically filled by JS -->
+    </div>
+    
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">₹0</span>
+      </div>
+      <div class="cart-summary-row">
+        <span>Delivery</span>
+        <span>FREE</span>
+      </div>
+      <div class="cart-summary-row total">
+        <span>Total</span>
+        <span id="cart-total">₹0</span>
+      </div>
+      
+      <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- Checkout Dialog Modal -->
+  <div class="checkout-modal-overlay" id="checkout-modal-overlay">
+    <div class="checkout-modal">
+      <div class="checkout-modal-header">
+        <h2 id="checkout-title">Shipping & Order Details</h2>
+        <button class="close-modal-btn" id="close-modal-btn" aria-label="Close Modal">&times;</button>
+      </div>
+      
+      <div class="checkout-modal-body" id="checkout-modal-body">
+        
+        <!-- Step 1: Shipping Details -->
+        <div id="checkout-step-shipping" class="checkout-step-panel active">
+          <form id="shipping-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="checkout-name">Full Name</label>
+                <input type="text" id="checkout-name" required placeholder="Aarav Sharma" value="Aarav Sharma">
+              </div>
+              <div class="form-group">
+                <label for="checkout-email">Email Address</label>
+                <input type="email" id="checkout-email" required placeholder="aarav@gmail.com" value="aarav@gmail.com">
+              </div>
+              <div class="form-group">
+                <label for="checkout-phone">Contact Number</label>
+                <input type="tel" id="checkout-phone" required placeholder="+91 98765 43210" value="+91 98765 43210">
+              </div>
+              <div class="form-group">
+                <label for="checkout-city">City</label>
+                <input type="text" id="checkout-city" required placeholder="New Delhi" value="New Delhi">
+              </div>
+              <div class="form-group full-width">
+                <label for="checkout-address">Delivery Address</label>
+                <input type="text" id="checkout-address" required placeholder="H.No 45, Green Park Extension" value="H.No 45, Green Park Extension">
+              </div>
+              <div class="form-group">
+                <label for="checkout-zip">ZIP / Postal Code</label>
+                <input type="text" id="checkout-zip" required placeholder="110016" value="110016">
+              </div>
+              <div class="form-group">
+                <label for="checkout-shipping-method">Shipping Speed</label>
+                <select id="checkout-shipping-method">
+                  <option value="standard" data-price="0">Standard Delivery (Free, 5-7 days)</option>
+                  <option value="express" data-price="250">Express Courier (+₹250, 2-3 days)</option>
+                  <option value="overnight" data-price="600">Overnight Priority (+₹600, 1 day)</option>
+                </select>
+              </div>
+              <div class="form-group full-width">
+                <label for="checkout-payment">Payment Method</label>
+                <select id="checkout-payment">
+                  <option value="card">Credit / Debit Card</option>
+                  <option value="upi">UPI (GPay, PhonePe)</option>
+                  <option value="cod">Cash on Delivery (COD)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Gifting Checkbox Option -->
+            <div class="gifting-row-checkbox">
+              <input type="checkbox" id="gifting-wrap-check">
+              <label for="gifting-wrap-check">🎁 Add Premium Handmade Gift Wrap & Personalized Message (+₹150)</label>
+            </div>
+            
+            <div class="form-group" id="gifting-message-field" style="display:none; margin-top:10px; margin-bottom:20px;">
+              <label for="gift-message-text">Personalized Card Message</label>
+              <textarea id="gift-message-text" rows="3" placeholder="Write a warm note to your loved ones..."></textarea>
+            </div>
+            
+            <div class="order-summary-box">
+              <div class="order-summary-title">Order Summary</div>
+              <div id="order-summary-items">
+                <!-- Rendered dynamically -->
+              </div>
+              <div class="order-summary-item total">
+                <span>Grand Total</span>
+                <span id="order-summary-total">₹0</span>
+              </div>
+            </div>
+            
+            <button type="submit" class="place-order-btn" id="goto-payment-btn">Continue to Payment</button>
+          </form>
+        </div>
+
+        <!-- Step 2: Simulated Secure Payment -->
+        <div id="checkout-step-payment" class="checkout-step-panel" style="display: none;">
+          
+          <!-- Card Fields Panel -->
+          <div id="payment-panel-card" class="payment-details-panel">
+            <div class="credit-card-mock">
+              <div class="card-chip"></div>
+              <div class="card-number-display" id="card-num-disp">•••• •••• •••• ••••</div>
+              <div class="card-holder-row">
+                <div>
+                  <div class="card-label">CARDHOLDER</div>
+                  <div class="card-holder-display" id="card-holder-disp">YOUR NAME</div>
+                </div>
+                <div>
+                  <div class="card-label">EXPIRES</div>
+                  <div class="card-expiry-display" id="card-exp-disp">MM/YY</div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="form-grid" style="margin-top: 20px;">
+              <div class="form-group full-width">
+                <label for="card-number">Card Number</label>
+                <input type="text" id="card-number" placeholder="4111 2222 3333 4444" maxlength="19" value="4111 2222 3333 4444">
+              </div>
+              <div class="form-group full-width">
+                <label for="card-name">Cardholder Name</label>
+                <input type="text" id="card-name" placeholder="Aarav Sharma" value="Aarav Sharma">
+              </div>
+              <div class="form-group">
+                <label for="card-expiry">Expiry Date</label>
+                <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5" value="12/28">
+              </div>
+              <div class="form-group">
+                <label for="card-cvv">CVV</label>
+                <input type="password" id="card-cvv" placeholder="•••" maxlength="3" value="123">
+              </div>
+            </div>
+          </div>
+          
+          <!-- UPI Fields Panel -->
+          <div id="payment-panel-upi" class="payment-details-panel" style="display: none;">
+            <div class="upi-logo-container">
+              <span class="upi-logo-text">UPI Unified Payments Interface</span>
+            </div>
+            <div class="form-group" style="margin-top: 15px;">
+              <label for="upi-id">Enter UPI ID (Virtual Payment Address)</label>
+              <input type="text" id="upi-id" placeholder="aaravsharma@okaxis" value="aaravsharma@okaxis">
+            </div>
+            <div class="upi-qr-placeholder">
+              <svg viewBox="0 0 100 100" width="80" height="80">
+                <rect x="10" y="10" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"/>
+                <rect x="15" y="15" width="10" height="10" fill="currentColor"/>
+                <rect x="70" y="10" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"/>
+                <rect x="75" y="15" width="10" height="10" fill="currentColor"/>
+                <rect x="10" y="70" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"/>
+                <rect x="15" y="75" width="10" height="10" fill="currentColor"/>
+                <rect x="40" y="20" width="6" height="6" fill="currentColor"/>
+                <rect x="50" y="35" width="6" height="6" fill="currentColor"/>
+                <rect x="35" y="50" width="6" height="6" fill="currentColor"/>
+                <rect x="55" y="60" width="6" height="6" fill="currentColor"/>
+                <rect x="70" y="70" width="12" height="12" fill="currentColor"/>
+              </svg>
+              <span>Scan QR Code to pay using Google Pay / PhonePe / BHIM</span>
+            </div>
+          </div>
+          
+          <!-- COD Fields Panel -->
+          <div id="payment-panel-cod" class="payment-details-panel" style="display: none;">
+            <div class="cod-container">
+              <span class="cod-icon">🚚</span>
+              <h3>Pay Cash on Delivery</h3>
+              <p>Confirm the details and click place order below. You will pay the amount in cash to the delivery executive when they drop off your framed photo at your address.</p>
+            </div>
+          </div>
+          
+          <div class="payment-security-badge">
+            <span>🔒 SSL Secure 256-bit Encryption • Simulated Gateway</span>
+          </div>
+
+          <div class="payment-action-row" style="margin-top: 24px; display: flex; gap: 12px;">
+            <button class="btn btn-secondary" id="payment-back-btn" style="flex: 1; padding: 12px; height: auto;">Back</button>
+            <button class="place-order-btn" id="payment-pay-btn" style="flex: 2; margin: 0; padding: 12px;">Pay & Complete Order</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Simulated Bank Processing Loading Screen -->
+        <div id="checkout-step-processing" class="checkout-step-panel" style="display: none; text-align: center; padding: 50px 20px;">
+          <div class="payment-processing-spinner"></div>
+          <h3 id="processing-status-title" style="margin-top: 24px; font-size: 20px;">Contacting Payment Gateway...</h3>
+          <p id="processing-status-desc" style="color: var(--text-secondary); margin-top: 8px; font-size: 13px;">Please do not close this window or refresh the page.</p>
+        </div>
+
+      </div>
+  </div>
+
+
+  <!-- ==================== ARTIST PRODUCT DETAILS MODAL ==================== -->
+  <div id="artist-product-modal" class="checkout-modal-overlay">
+    <div class="checkout-modal" style="max-width: 960px; width: 95%;">
+      
+      <div class="checkout-modal-header">
+        <h2 id="artist-modal-title">Signature Artwork Details</h2>
+        <span class="close-modal-btn" id="close-artist-modal">&times;</span>
+      </div>
+      
+      <div class="checkout-modal-body" style="padding: 24px;">
+        <div class="studio-grid" style="margin: 0; gap: 30px;">
+          
+          <!-- Left Column: Large Preview Visualizer -->
+          <div class="preview-panel" style="min-height: auto; padding: 24px; position: relative; top: 0; background-color: var(--bg-primary);">
+            <div class="preview-view-toggle" style="margin-bottom: 15px;">
+              <button class="view-btn active" id="artist-view-studio-btn">Framed View</button>
+              <button class="view-btn" id="artist-view-room-btn">See in Room</button>
+            </div>
+            
+            <!-- Mode A: Framed Canvas -->
+            <div class="framing-workspace" id="artist-studio-workspace" style="height: 340px; width: 100%;">
+              <div class="frame-wrapper frame-walnut" id="artist-live-frame" style="width: 240px; height: 240px; border-width: 14px;">
+                <div class="mat-board mat-swatch-white" id="artist-live-mat" style="padding: 18px;">
+                  <div class="mat-bevel">
+                    <div class="photo-canvas-container" id="artist-photo-canvas">
+                      <!-- Populated dynamically -->
+                      <div class="glass-reflection active" id="artist-glass-glare"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mode B: Room Backdrop -->
+            <div class="room-visualizer-container" id="artist-room-workspace" style="height: 340px; width: 100%; background-image: url('assets/room_living.png');">
+              <div class="room-frame-positioner" id="artist-room-frame-positioner" style="top: 36%; left: 50%; transform: translate(-50%, -50%) scale(0.32);">
+                <div class="frame-wrapper frame-walnut" id="artist-room-frame-clone" style="width: 240px; height: 240px; border-width: 14px;">
+                  <div class="mat-board mat-swatch-white" id="artist-room-mat-clone" style="padding: 18px;">
+                    <div class="mat-bevel">
+                      <div class="photo-canvas-container" id="artist-room-canvas-clone">
+                        <!-- Populated dynamically -->
+                        <div class="glass-reflection active" id="artist-room-glass-clone"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="room-helper-text" style="font-size: 9px; padding: 2px 8px; bottom: 8px;">Drag frame to reposition on the wall</div>
+            </div>
+          </div>
+
+            <!-- Right Column: Certificate Card & Configurations -->
+            <div class="config-panel" style="padding: 0; background: transparent; border: none; box-shadow: none; gap: 20px;">
+              
+              <!-- Certificate Card -->
+              <div class="certificate-card">
+                <div class="cert-border-outer">
+                  <div class="cert-border-inner">
+                    <div class="cert-header">
+                      <h4>CERTIFICATE OF AUTHENTICITY</h4>
+                      <p>Printora Signature Collections</p>
+                    </div>
+                    
+                    <div class="cert-body">
+                      <p class="cert-intro">This certifies that the accompanying framed print is a licensed original creation from the artist’s collection.</p>
+                      
+                      <div class="cert-meta-grid">
+                        <div><strong>Artist:</strong> <span id="cert-artist-name">-</span></div>
+                        <div><strong>Medium:</strong> <span id="cert-medium">-</span></div>
+                        <div><strong>Year:</strong> <span id="cert-year">-</span></div>
+                      </div>
+                      
+                      <div class="cert-inspiration">
+                        <strong>Artist's Inspiration:</strong>
+                        <p id="cert-inspiration-quote">"..."</p>
+                      </div>
+
+                      <div class="cert-footer-row">
+                        <div class="cert-badge">
+                          <span class="gold-stamp">🏆</span>
+                          <span class="badge-lbl">Original licensed<br>by the artist</span>
+                        </div>
+                        <div class="cert-signature-block">
+                          <div class="signature-display" id="cert-signature-svg">
+                            <!-- Vector signature loaded dynamically -->
+                          </div>
+                          <span class="sig-label">Artist Signature</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Options and Checkout button -->
+              <div class="summary-checkout-box" style="margin-top: 0; background-color: var(--bg-primary);">
+                <div class="form-grid" style="margin: 0 0 12px; gap: 10px;">
+                  <div class="form-group">
+                    <label for="artist-size-select">Print Size</label>
+                    <select id="artist-size-select" style="padding: 6px 10px; font-size: 12.5px;">
+                      <option value="A5">A5 (6" × 8")</option>
+                      <option value="A4" selected>A4 (8" × 11")</option>
+                      <option value="A3">A3 (11" × 16")</option>
+                      <option value="8x10">8" × 10"</option>
+                      <option value="12x12">12" × 12" Square</option>
+                      <option value="12x18">12" × 18"</option>
+                      <option value="16x20">16" × 20"</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="artist-frame-select">Custom Frame</label>
+                    <select id="artist-frame-select" style="padding: 6px 10px; font-size: 12.5px;">
+                      <option value="walnut" selected>Classic Walnut</option>
+                      <option value="oak">Warm Oak</option>
+                      <option value="birch">Light Birch</option>
+                      <option value="rustic">Rustic Driftwood</option>
+                      <option value="metal-black">Matte Black</option>
+                      <option value="metal-white">Matte White</option>
+                      <option value="metal-gold">Brass Gold</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="price-summary-row" style="border-top:1px dashed var(--border-color); padding-top:12px; margin-bottom:8px;">
+                  <span class="label">Framed Art Total:</span>
+                  <span class="price" id="artist-total-price">₹0</span>
+                </div>
+
+                <button class="place-order-btn" id="artist-add-cart-btn" style="margin: 0; padding: 12px; font-size: 14px;">Add Framed Artwork to Cart</button>
+              </div>
+
+            </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bulk Order Dialog Modal -->
+  <div class="checkout-modal-overlay" id="bulk-modal-overlay">
+    <div class="checkout-modal">
+      <div class="checkout-modal-header">
+        <h2>Bulk Framing Inquiry</h2>
+        <button class="close-modal-btn" id="close-bulk-modal" aria-label="Close Modal">&times;</button>
+      </div>
+      <div class="checkout-modal-body">
+        <p>Planning an exhibition, gifting suite, or office gallery wall? We offer discounts for orders of 10+ frames.</p>
+        <form id="bulk-inquiry-form" style="margin-top:15px;">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="bulk-name">Your Name</label>
+              <input type="text" id="bulk-name" required placeholder="Aarav Sharma">
+            </div>
+            <div class="form-group">
+              <label for="bulk-email">Email Address</label>
+              <input type="email" id="bulk-email" required placeholder="aarav@gmail.com">
+            </div>
+            <div class="form-group">
+              <label for="bulk-count">Quantity Expected</label>
+              <input type="number" id="bulk-count" required min="5" placeholder="15">
+            </div>
+            <div class="form-group">
+              <label for="bulk-wood">Preferred Frame Wood</label>
+              <select id="bulk-wood">
+                <option value="walnut">Solid Walnut</option>
+                <option value="oak">Solid Oak</option>
+                <option value="birch">Solid Birch</option>
+                <option value="metal">Gallery Metal Black</option>
+                <option value="mix">Mix / Assorted</option>
+              </select>
+            </div>
+            <div class="form-group full-width">
+              <label for="bulk-details">Event Details / Delivery Timeframe</label>
+              <textarea id="bulk-details" rows="3" required placeholder="Tell us about your project..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Submit Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+  <!-- Diagnostic Debug Panel (Clean error catcher) -->
+  <div id="debug-log-panel" style="position: fixed; bottom: 20px; right: 20px; background: rgba(30, 10, 10, 0.95); color: #ff6b6b; padding: 16px; border-radius: 8px; font-family: monospace; font-size: 11px; max-width: 380px; z-index: 100000; border: 1.5px solid #ff4a4a; box-shadow: 0 10px 30px rgba(0,0,0,0.5); display: none;">
+    <strong style="display: block; border-bottom: 1px dashed #ff4a4a; padding-bottom: 5px; margin-bottom: 8px; font-size: 12px; color: #ff8b8b;">⚠️ Printora Runtime Diagnostic Log</strong>
+    <div id="debug-log-content" style="white-space: pre-wrap; max-height: 200px; overflow-y: auto; line-height: 1.4;"></div>
+  </div>
+  <script>
+    function logErrorToPanel(msg, file, line) {
+      const panel = document.getElementById('debug-log-panel');
+      const content = document.getElementById('debug-log-content');
+      if (panel && content) {
+        panel.style.display = 'block';
+        const fileBase = file ? file.split('/').pop() : 'unknown';
+        content.textContent += `[Error] ${msg}\nLine: ${line || '?'}, File: ${fileBase}\n\n`;
+      }
+    }
+    window.addEventListener('error', function(e) {
+      logErrorToPanel(e.message, e.filename, e.lineno);
+    });
+    window.addEventListener('unhandledrejection', function(e) {
+      logErrorToPanel('Promise Rejected: ' + e.reason, '', '');
+    });
+  </script>
+</body>
+</html>
