@@ -6,7 +6,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
 
 :root {
-  /* Soft, Subtle, Warm & Handcrafted Light Theme Color Palette */
+  /* Soft, Subtle, Warm & Studio Light Theme Color Palette */
   --bg-primary: #FAF9F6;       /* Warm White */
   --bg-secondary: #F8F5F1;     /* Cream */
   --bg-tertiary: #EFE7DD;      /* Light Beige */
@@ -17,7 +17,7 @@
   --text-primary: #333333;     /* Charcoal for text */
   --text-secondary: #6B6862;   /* Soft slate/grey */
   
-  /* Additional Accents for Handcrafted premium highlights */
+  /* Additional Accents for Studio premium highlights */
   --accent-clay: #C28269;      /* Terracotta Clay */
   --accent-clay-hover: #AA6E56;
   --accent-brass: #C09956;     /* Metallic gold/brass */
@@ -144,6 +144,10 @@ body.dark-theme header.sticky-nav {
   background-color: rgba(24, 23, 21, 0.85);
 }
 
+header.sticky-nav .container {
+  max-width: 1400px;
+}
+
 .nav-container {
   display: flex;
   justify-content: space-between;
@@ -153,25 +157,27 @@ body.dark-theme header.sticky-nav {
 
 .logo {
   font-family: var(--font-serif);
-  font-size: 24px;
-  font-weight: 700;
-  letter-spacing: -0.5px;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
   color: var(--text-primary);
   display: flex;
-  align-items: center;
-  gap: 8px;
+  align-items: baseline;
+  gap: 10px;
+  text-decoration: none;
+  margin-right: 48px;
 }
 
 .logo span {
-  font-size: 10px;
+  font-size: 11px;
   font-family: var(--font-sans);
   text-transform: uppercase;
-  letter-spacing: 1.5px;
-  background: var(--accent-clay);
-  color: #FFFFFF;
-  padding: 2px 6px;
-  border-radius: 3px;
-  font-weight: 600;
+  letter-spacing: 3px;
+  background: transparent;
+  color: var(--accent-clay);
+  padding: 0;
+  border-radius: 0;
+  font-weight: 500;
 }
 
 .nav-menu {
@@ -180,7 +186,7 @@ body.dark-theme header.sticky-nav {
 
 .nav-links {
   display: flex;
-  gap: 24px;
+  gap: 30px;
   list-style: none;
 }
 
