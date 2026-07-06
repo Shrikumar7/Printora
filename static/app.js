@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
       glassType: 'standard',    // standard, premium, glare-free, uv
       glassPrice: 0,
       
-      imageSrc: 'assets/sample_art_1.png',
+      imageSrc: '/static/assets/sample_art_1.png',
       imageType: 'image',       // 'image' or 'svg'
       
       // Image position transformations inside preview window
@@ -113,7 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
       matColor: 'cream',
       matColorName: 'Warm Cream',
       glassType: 'standard',
-      imageSrc: 'assets/sample_art_1.png',
+      imageSrc: '/static/assets/sample_art_1.png',
       imageType: 'image'
     },
     antique: {
@@ -362,7 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'family',
       rating: 4.8,
       reviews: 14,
-      imageSrc: 'assets/sample_art_1.png',
+      imageSrc: '/static/assets/sample_art_1.png',
       imageType: 'image',
       price: 2100,
       config: {
@@ -378,7 +378,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'wedding',
       rating: 4.9,
       reviews: 29,
-      imageSrc: 'assets/hero_room.png',
+      imageSrc: '/static/assets/hero_room.png',
       imageType: 'image',
       price: 3400,
       config: {
@@ -410,7 +410,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'travel',
       rating: 4.9,
       reviews: 42,
-      imageSrc: 'assets/sample_art_1.png',
+      imageSrc: '/static/assets/sample_art_1.png',
       imageType: 'image',
       price: 2900,
       config: {
@@ -442,7 +442,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'baby',
       rating: 5.0,
       reviews: 12,
-      imageSrc: 'assets/sample_art_1.png',
+      imageSrc: '/static/assets/sample_art_1.png',
       imageType: 'image',
       price: 1650,
       config: {
@@ -458,7 +458,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'nature',
       rating: 4.8,
       reviews: 31,
-      imageSrc: 'assets/sample_art_1.png',
+      imageSrc: '/static/assets/sample_art_1.png',
       imageType: 'image',
       price: 1550,
       config: {
@@ -772,7 +772,62 @@ document.addEventListener('DOMContentLoaded', () => {
   // 3. Initialize Application State
   // ----------------------------------------------------
 
-  function init() {
+  async function init() {
+    // 1. Fetch pricing rates from Django API
+    try {
+      const response = await fetch('/api/pricing/');
+      if (response.ok) {
+        const pricingData = await response.json();
+        state.pricingRates.multiplier = pricingData.multiplier;
+        state.pricingRates.sizes = pricingData.sizes;
+        state.pricingRates.frames = pricingData.frames;
+      }
+    } catch (e) {
+      console.error("Failed to load pricing from API:", e);
+    }
+
+    // 2. Fetch artists and products from Django API
+    try {
+      const response = await fetch('/api/artists/');
+      if (response.ok) {
+        const artistData = await response.json();
+        for (let key in artists) delete artists[key];
+        Object.assign(artists, artistData.artists);
+        
+        artistProducts.length = 0;
+        artistProducts.push(...artistData.products);
+      }
+    } catch (e) {
+      console.error("Failed to load artists from API:", e);
+    }
+
+    // 3. Fetch saved designs from Django API
+    try {
+      const response = await fetch('/api/saved-designs/?email=aarav@gmail.com');
+      if (response.ok) {
+        const dbConfigs = await response.json();
+        const apiWishlist = dbConfigs.map(c => ({
+          id: 'design_' + c.id,
+          title: c.title,
+          config: {
+            size: c.printSize,
+            frameStyle: c.frameStyle,
+            matColor: c.matColor,
+            glassType: c.glassType,
+            imageSrc: c.imageSrc,
+            totalPrice: c.price,
+            width: c.printSize.includes('x') ? parseInt(c.printSize.split('x')[0]) : 12,
+            height: c.printSize.includes('x') ? parseInt(c.printSize.split('x')[1]) : 12,
+            frameName: c.frameStyle,
+            imageType: c.imageSrc.includes('svg') || c.imageSrc === 'portrait' ? 'svg' : 'image',
+          }
+        }));
+        state.wishlist.push(...apiWishlist.filter(item => !state.wishlist.some(w => w.title === item.title)));
+      }
+    } catch (e) {
+      console.error("Failed to load saved designs from API:", e);
+    }
+
     // Load local storage states
     loadDataFromStorage();
 
@@ -1050,7 +1105,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Sample Art clickers
-    samplePhotoBtn1.addEventListener('click', () => { selectSampleArt(samplePhotoBtn1, 'assets/sample_art_1.png'); });
+    samplePhotoBtn1.addEventListener('click', () => { selectSampleArt(samplePhotoBtn1, '/static/assets/sample_art_1.png'); });
     samplePhotoBtn2.addEventListener('click', () => { selectSampleArt(samplePhotoBtn2, 'abstract'); });
     samplePhotoBtn3.addEventListener('click', () => { selectSampleArt(samplePhotoBtn3, 'portrait'); });
 
@@ -1331,7 +1386,7 @@ document.addEventListener('DOMContentLoaded', () => {
         state.selectedRoom = room;
         
         // Update backdrop image
-        roomWorkspace.style.backgroundImage = `url('assets/room_${room}.png')`;
+        roomWorkspace.style.backgroundImage = `url('/static/assets/room_${room}.png')`;
         
         // Setup initial scale factor based on room template coordinates
         let defaultScale = 0.4;
@@ -1606,6 +1661,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
       presets.modernist.basePrice = state.pricingRates.sizes['12x18'];
       presets.modernist.framePrice = state.pricingRates.frames['metal-black'];
+
+      // POST new pricing rates to Django API
+      fetch('/api/pricing/update/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(state.pricingRates)
+      }).catch(e => console.error("Failed to update pricing on server:", e));
 
       alert("Pricing parameters saved successfully. All catalog frames and builders are updated.");
       navigateTo('studio');
@@ -2708,6 +2770,13 @@ document.addEventListener('DOMContentLoaded', () => {
     state.orders.push(orderObj);
     localStorage.setItem('printora_orders', JSON.stringify(state.orders));
 
+    // Send order to Django backend database
+    fetch('/api/orders/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(orderObj)
+    }).catch(e => console.error("Failed to post order to server:", e));
+
     // Render success printout
     checkoutModalBody.innerHTML = `
       <div class="success-screen">
@@ -2766,13 +2835,14 @@ Grand Total : ₹${subtotal.toLocaleString('en-IN')}
   // 19. Account Saved Designs Wishlist
   // ----------------------------------------------------
 
-  function saveCurrentDesignToAccount() {
+  async function saveCurrentDesignToAccount() {
     const configCopy = { ...state.config };
     const designId = 'design_' + Date.now();
+    const title = `${configCopy.frameName} (${configCopy.width}"x${configCopy.height}") Layout`;
     
     const designObj = {
       id: designId,
-      title: `${configCopy.frameName} (${configCopy.width}"x${configCopy.height}") Layout`,
+      title: title,
       config: configCopy
     };
 
@@ -2781,6 +2851,26 @@ Grand Total : ₹${subtotal.toLocaleString('en-IN')}
     
     updateWishlistUI();
     updateSavedDesignsList();
+
+    // POST to Django backend
+    try {
+      await fetch('/api/saved-designs/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email: 'aarav@gmail.com', // Default simulated user email
+          title: title,
+          frameStyle: configCopy.frameStyle,
+          matColor: configCopy.matColor,
+          glassType: configCopy.glassType,
+          printSize: configCopy.size,
+          imageSrc: configCopy.imageSrc,
+          price: state.config.totalPrice
+        })
+      });
+    } catch (e) {
+      console.error("Failed to save configuration to database:", e);
+    }
     
     alert("This framing configuration was saved to your Account dashboard designs wishlist.");
   }
@@ -2855,14 +2945,27 @@ Grand Total : ₹${subtotal.toLocaleString('en-IN')}
   // 20. Order Tracking search engine
   // ----------------------------------------------------
 
-  function runOrderTrackingSearch() {
+  async function runOrderTrackingSearch() {
     const query = orderTrackingSearchInput.value.trim().toUpperCase();
     if (!query) {
       alert("Please enter an Order ID starting with PR-");
       return;
     }
 
-    const order = state.orders.find(o => o.id === query);
+    let order = state.orders.find(o => o.id === query);
+    
+    if (!order) {
+      try {
+        const response = await fetch(`/api/orders/track/${query}/`);
+        if (response.ok) {
+          order = await response.json();
+          state.orders.push(order);
+        }
+      } catch (e) {
+        console.error("Error fetching order tracking info from server:", e);
+      }
+    }
+
     if (!order) {
       alert("Order ID not found. Try searching for PR-829312 or PR-410928");
       trackingStatusDisplay.style.display = 'none';

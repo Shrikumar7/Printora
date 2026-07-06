@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Printora | Premium Bespoke Custom Photo Framing Studio</title>
   <meta name="description" content="Transform your memories into timeless wall art. Customize genuine timber frames, acid-free mats, museum glass, and visualize in high-resolution rooms. Handcrafted to order.">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="{% static 'style.css' %}">
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -156,7 +157,7 @@
                   <div class="mat-board mat-swatch-cream" style="padding: 15px;">
                     <div class="mat-bevel">
                       <div class="photo-canvas-container">
-                        <img src="assets/sample_art_1.png" alt="Nordic Warmth Sample">
+                        <img src="{% static 'assets/sample_art_1.png' %}" alt="Nordic Warmth Sample">
                       </div>
                     </div>
                   </div>
@@ -503,7 +504,7 @@
               <div class="mat-board mat-swatch-white" id="live-mat">
                 <div class="mat-bevel">
                   <div class="photo-canvas-container" id="photo-canvas">
-                    <img src="assets/sample_art_1.png" alt="Live custom preview" class="photo-preview" id="preview-image">
+                    <img src="{% static 'assets/sample_art_1.png' %}" class="photo-preview" id="preview-image" alt="Live custom preview">
                     <div class="glass-reflection" id="glass-glare"></div>
                     <div class="acrylic-studs" id="acrylic-studs" style="display: none;">
                       <div class="stud top-left"></div>
@@ -561,7 +562,7 @@
           </div>
 
           <!-- Mode B: Room Mockup Visualizer -->
-          <div class="room-visualizer-container" id="room-workspace" style="background-image: url('assets/room_living.png');">
+          <div class="room-visualizer-container" id="room-workspace" style="background-image: url('{% static 'assets/room_living.png' %}');">
             <div class="room-selector">
               <button class="room-select-btn active" data-room="living">Living Room</button>
               <button class="room-select-btn" data-room="bedroom">Bedroom</button>
@@ -574,7 +575,7 @@
                 <div class="mat-board mat-swatch-white" id="room-mat-clone">
                   <div class="mat-bevel">
                     <div class="photo-canvas-container">
-                      <img src="assets/sample_art_1.png" alt="Room preview copy" class="photo-preview" id="room-image-clone">
+                      <img src="{% static 'assets/sample_art_1.png' %}" class="photo-preview" id="room-image-clone" alt="Room preview copy">
                       <div class="glass-reflection" id="room-glass-clone"></div>
                       <div class="acrylic-studs" id="room-acrylic-studs" style="display: none;">
                         <div class="stud top-left"></div>
@@ -618,8 +619,8 @@
             <div class="upload-divider">Or choose sample art</div>
             
             <div class="sample-photos">
-              <button class="sample-photo-btn active" id="sample-art-btn-1" data-art="assets/sample_art_1.png">
-                <img src="assets/sample_art_1.png" alt="Muted Leaf">
+              <button class="sample-photo-btn active" id="sample-art-btn-1" data-art="{% static 'assets/sample_art_1.png' %}">
+                <img src="{% static 'assets/sample_art_1.png' %}" alt="Muted Leaf">
               </button>
               <button class="sample-photo-btn" id="sample-art-btn-2" data-art="abstract">
                 <svg viewBox="0 0 100 100" style="width: 100%; height: 100%; object-fit: cover;">
@@ -1054,7 +1055,7 @@
                 <div class="mat-board" id="compare-mat-a">
                   <div class="mat-bevel">
                     <div class="photo-canvas-container">
-                      <img src="assets/sample_art_1.png" alt="A Preview" class="photo-preview" id="compare-img-a">
+                       <img src="{% static 'assets/sample_art_1.png' %}" class="photo-preview" id="compare-img-a" alt="A Preview">
                       <div class="glass-reflection" id="compare-glass-a"></div>
                     </div>
                   </div>
@@ -1075,7 +1076,7 @@
                 <div class="mat-board" id="compare-mat-b">
                   <div class="mat-bevel">
                     <div class="photo-canvas-container">
-                      <img src="assets/sample_art_1.png" alt="B Preview" class="photo-preview" id="compare-img-b">
+                       <img src="{% static 'assets/sample_art_1.png' %}" class="photo-preview" id="compare-img-b" alt="B Preview">
                       <div class="glass-reflection" id="compare-glass-b"></div>
                     </div>
                   </div>
@@ -1568,7 +1569,7 @@
             </div>
 
             <!-- Mode B: Room Backdrop -->
-            <div class="room-visualizer-container" id="artist-room-workspace" style="height: 340px; width: 100%; background-image: url('assets/room_living.png');">
+            <div class="room-visualizer-container" id="artist-room-workspace" style="height: 340px; width: 100%; background-image: url('{% static 'assets/room_living.png' %}');">
               <div class="room-frame-positioner" id="artist-room-frame-positioner" style="top: 36%; left: 50%; transform: translate(-50%, -50%) scale(0.32);">
                 <div class="frame-wrapper frame-walnut" id="artist-room-frame-clone" style="width: 240px; height: 240px; border-width: 14px;">
                   <div class="mat-board mat-swatch-white" id="artist-room-mat-clone" style="padding: 18px;">
@@ -1718,7 +1719,7 @@
     </div>
   </div>
 
-  <script src="app.js"></script>
+  <script src="{% static 'app.js' %}"></script>
 
   <!-- Diagnostic Debug Panel (Clean error catcher) -->
   <div id="debug-log-panel" style="position: fixed; bottom: 20px; right: 20px; background: rgba(30, 10, 10, 0.95); color: #ff6b6b; padding: 16px; border-radius: 8px; font-family: monospace; font-size: 11px; max-width: 380px; z-index: 100000; border: 1.5px solid #ff4a4a; box-shadow: 0 10px 30px rgba(0,0,0,0.5); display: none;">
