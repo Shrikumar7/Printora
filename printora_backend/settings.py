@@ -76,12 +76,8 @@ WSGI_APPLICATION = 'printora_backend.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'printora',
-        'USER': 'postgres',
-        'PASSWORD': 'password',  # <-- REPLACE with your actual PostgreSQL postgres user password
-        'HOST': 'localhost',
-        'PORT': '5432',
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
 
