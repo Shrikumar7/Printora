@@ -1107,7 +1107,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Sample Art clickers
     samplePhotoBtn1.addEventListener('click', () => { selectSampleArt(samplePhotoBtn1, '/static/assets/sample_art_1.png'); });
     samplePhotoBtn2.addEventListener('click', () => { selectSampleArt(samplePhotoBtn2, 'abstract'); });
-    samplePhotoBtn3.addEventListener('click', () => { selectSampleArt(samplePhotoBtn3, 'portrait'); });
+    samplePhotoBtn3.addEventListener('click', () => { selectSampleArt(samplePhotoBtn3, '/static/assets/sample_art_2.jpg'); });
 
     // Orientation toggle
     orientationButtons.forEach(btn => {
