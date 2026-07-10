@@ -1134,6 +1134,7 @@ document.addEventListener('DOMContentLoaded', () => {
       option.classList.add('active');
       customSizeToggle.checked = false;
       customDimensionsSliders.style.display = 'none';
+      sizeOptionsGrid.style.display = '';
 
       state.config.size = option.getAttribute('data-size');
       const w = parseInt(option.getAttribute('data-width'));
@@ -1159,6 +1160,7 @@ document.addEventListener('DOMContentLoaded', () => {
     customSizeToggle.addEventListener('change', () => {
       const isCustom = customSizeToggle.checked;
       customDimensionsSliders.style.display = isCustom ? 'block' : 'none';
+      sizeOptionsGrid.style.display = isCustom ? 'none' : '';
       if (isCustom) {
         sizeOptionsGrid.querySelectorAll('.size-option').forEach(o => o.classList.remove('active'));
         handleCustomSizeChange();
@@ -2416,6 +2418,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (state.config.size === 'custom') {
       customSizeToggle.checked = true;
       customDimensionsSliders.style.display = 'block';
+      sizeOptionsGrid.style.display = 'none';
       customWidthSlider.value = state.config.width;
       customHeightSlider.value = state.config.height;
       customWidthVal.textContent = `${state.config.width} in`;
@@ -2423,6 +2426,7 @@ document.addEventListener('DOMContentLoaded', () => {
     } else {
       customSizeToggle.checked = false;
       customDimensionsSliders.style.display = 'none';
+      sizeOptionsGrid.style.display = '';
     }
 
     // Materials style
