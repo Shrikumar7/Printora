@@ -580,6 +580,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const samplePhotoBtn1 = document.getElementById('sample-art-btn-1');
   const samplePhotoBtn2 = document.getElementById('sample-art-btn-2');
   const samplePhotoBtn3 = document.getElementById('sample-art-btn-3');
+  const samplePhotoBtn4 = document.getElementById('sample-art-btn-4');
   const orientationButtons = document.querySelectorAll('#orientation-toggle-group .toggle-btn');
   const sizeOptionsGrid = document.getElementById('size-options-grid');
   const customSizeToggle = document.getElementById('custom-size-toggle');
@@ -1108,6 +1109,7 @@ document.addEventListener('DOMContentLoaded', () => {
     samplePhotoBtn1.addEventListener('click', () => { selectSampleArt(samplePhotoBtn1, '/static/assets/sample_art_1.png'); });
     samplePhotoBtn2.addEventListener('click', () => { selectSampleArt(samplePhotoBtn2, '/static/assets/sample_art_2.jpg'); });
     samplePhotoBtn3.addEventListener('click', () => { selectSampleArt(samplePhotoBtn3, '/static/assets/sample_art_3.jpg'); });
+    samplePhotoBtn4.addEventListener('click', () => { selectSampleArt(samplePhotoBtn4, '/static/assets/sample_art_4.jpg'); });
 
     // Orientation toggle
     orientationButtons.forEach(btn => {
