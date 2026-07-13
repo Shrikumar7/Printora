@@ -5,7 +5,7 @@ Thumbs.db
 # Log files
 *.log
 
-# Dependency directories (if npm is used in the future)
+# Dependency directories
 node_modules/
 jspm_packages/
 web_modules/
@@ -18,3 +18,12 @@ web_modules/
 *.njsproj
 *.sln
 *.sw?
+
+# Python and Django
+db.sqlite3
+*.pyc
+__pycache__/
+.venv/
+venv/
+env/
+.env
